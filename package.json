@@ -1,6 +1,6 @@
 {
   "name": "universal-master-context",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Lightweight, adaptive Master Context generator contoured to any project, AI model, skill, repo, and computer spec.",
   "type": "module",
   "main": "scripts/validate-handoff.mjs",
